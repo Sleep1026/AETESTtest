@@ -287,6 +287,7 @@ autoreel:
       effects:
         - AUTO_REEL
 gemify:
+  enabled: false
   display: '%group-color%Gemify'
   description: Chance for an ore block to turn into it's block
   applies-to: Pickaxe
@@ -678,6 +679,7 @@ hasten:
       effects:
         - POTION:FAST_DIGGING:2:80
 haste:
+  enabled: false
   display: '%group-color%Haste'
   description: Allows you to swing your tools faster.
   applies-to: Tools
@@ -3615,6 +3617,7 @@ reinforced:
       effects:
         - DECREASE_DAMAGE:45
 restore:
+  enabled: false
   display: '%group-color%Restore'
   description: |-
     Upon breaking, item has a chance
@@ -5264,6 +5267,7 @@ blacksmith:
         - HALF_DAMAGE
         - PARTICLE:BLOCK_DUST:20:1
 immortal:
+  enabled: false
   display: '%group-color%Immortal'
   description: |-
     Chance to prevents your armor
@@ -5295,6 +5299,7 @@ immortal:
       effects:
         - ADD_DURABILITY_ARMOR:10 @Victim
 unbreakable:
+  enabled: false
   display: '%group-color%Unbreakable'
   description: Tools with this enchant become unbreakable
   applies-to: Tools
@@ -5503,6 +5508,7 @@ deadshot:
       effects:
         - INCREASE_DAMAGE:100 @Attacker
 soulbound:
+  enabled: false
   display: '%group-color%Soulbound'
   description: A chance to keep item on death.
   applies-to: Weapons + Tools + Bows
@@ -5530,6 +5536,7 @@ soulbound:
       effects:
         - KEEP_ON_DEATH
 neutralize:
+  enabled: false
   display: '%group-color%Neutralize'
   description: Chance to disarm opponent.
   applies-to: Bow, Crossbow
@@ -5552,6 +5559,7 @@ neutralize:
       effects:
         - DISARM @Victim
 disarm:
+  enabled: false
   display: '%group-color%Disarm'
   description: Chance to disarm opponent.
   applies-to: Swords
@@ -5578,6 +5586,7 @@ disarm:
       effects:
         - DISARM @Victim
 phoenix:
+  enabled: false
   display: '%group-color%Phoenix'
   description: Chance to revive yourself when killed.
   applies-to: Chestplates
@@ -5602,6 +5611,7 @@ phoenix:
       effects:
         - REVIVE @Victim
 scare:
+  enabled: false
   display: '%group-color%Scare'
   description: |-
     Chance to replace your opponents helmet
@@ -5904,6 +5914,7 @@ slingshot:
       effects:
         - BOOST:UP:16
 nulify:
+  enabled: false
   display: '%group-color%Nulify'
   description: |-
     Chance to deal double damage
@@ -5953,6 +5964,7 @@ nulify:
         - POTION:BLINDNESS:3:80 @Victim
         - PARTICLE:FLASH:4:0 @Victim
 rush:
+  enabled: false
   display: '%group-color%Rush'
   description: |-
     Chance of speed boost when
@@ -5989,6 +6001,7 @@ rush:
         - REMOVE_SOULS:10
         - POTION:SPEED:5:60
 diploid:
+  enabled: false
   display: '%group-color%Diploid'
   description: |-
     Chance to multiply mob drops.
@@ -6030,6 +6043,7 @@ diploid:
       effects:
         - MORE_DROPS:1
 multiplication:
+  enabled: false
   display: '%group-color%Multiplication'
   description: |-
     Chance to multiply ore drops.
@@ -6217,6 +6231,7 @@ fuddle:
       effects:
         - SHUFFLE_HOTBAR @Victim
 spiritmaster:
+  enabled: false
   display: '%group-color%Spiritmaster'
   description: |-
     Chance to get more souls
@@ -6243,6 +6258,7 @@ spiritmaster:
         - ADD_SOULS:1
         - PARTICLE:HEART:1:0
 axeofspirits:
+  enabled: false
   display: '%group-color%Axe of Spirits'
   description: |-
     Chance to get more souls
@@ -6269,6 +6285,7 @@ axeofspirits:
         - ADD_SOULS:1
         - PARTICLE:HEART:1:0
 soulminer:
+  enabled: false
   display: '%group-color%Soulminer'
   description: Chance to get souls by mining.
   applies-to: Pickaxe
@@ -6293,6 +6310,7 @@ soulminer:
         - ADD_SOULS:1
         - PARTICLE:HEART:1:0
 soulgrind:
+  enabled: false
   display: '%group-color%Soulgrind'
   description: Chance to get souls by killing mobs.
   applies-to: Swords
